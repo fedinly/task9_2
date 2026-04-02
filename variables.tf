@@ -5,6 +5,9 @@ variable "vms_resources" {
 variable "vms_metadata" {
   description = "metadata"
 }
+variable "stor" {
+  description = "vm_with_3_disks"
+}
 
 variable "token" {
   type        = string
